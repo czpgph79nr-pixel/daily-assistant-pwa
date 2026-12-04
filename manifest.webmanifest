@@ -1,0 +1,53 @@
+{
+  "name": "하루비서 — 생활 정보",
+  "short_name": "하루비서",
+  "description": "날씨·미세먼지·뉴스·정부지원사업을 한 화면에서 확인하고 AI에게 물어보는 모바일 생활 비서",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f1f4f8",
+  "theme_color": "#f1f4f8",
+  "categories": ["lifestyle", "news", "weather", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "뉴스 보기",
+      "short_name": "뉴스",
+      "url": "./index.html#news"
+    },
+    {
+      "name": "지원사업 찾기",
+      "short_name": "지원사업",
+      "url": "./index.html#support"
+    }
+  ]
+}

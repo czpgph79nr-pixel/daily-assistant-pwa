@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="하루비서 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6bff"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe082"/>
+      <stop offset="1" stop-color="#ffb300"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="196" cy="190" r="66" fill="url(#sun)"/>
+  <path d="M128 340c0-34 27-61 61-61 8 0 16 1 23 4 14-30 45-51 80-51 49 0 88 39 88 88v6h8c24 0 44 19 44 43s-20 43-44 43H170c-23 0-42-19-42-42v-30z" fill="#ffffff"/>
+  <circle cx="338" cy="150" r="16" fill="#ffffff" opacity="0.85"/>
+  <circle cx="382" cy="196" r="10" fill="#ffffff" opacity="0.6"/>
+</svg>
